@@ -70,8 +70,8 @@ git push
 ```json
 "projects": [
   {
-    "name": "LM Chat × Colibri",
-    "url": "https://github.com/creator-mine/lm-chat",
+    "name": "Lumen Bridge",
+    "url": "https://github.com/Lumen-Bridge/Lumen-Bridge-CB",
     "stack": "Flutter · Dart · Go",
     "description": "Что это и зачем.",
   }

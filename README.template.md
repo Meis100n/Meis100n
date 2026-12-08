@@ -23,7 +23,7 @@
 ### Чем занимаюсь
 
 - Aethryn: движок, язык, физика, рендер
-- LM Chat × Colibri: клиент и relay
+- Lumen Bridge: клиент, панель и relay
 - Linux, systemd, nginx, Docker
 
 </td>

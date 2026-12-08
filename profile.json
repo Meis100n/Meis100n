@@ -5,7 +5,7 @@
   "headline": "3D-движок на C++17",
   "about": [
     "Основное занятие: Aethryn. Это 3D-движок на C++17, который я пишу с нуля. У него свой язык `.ae`, интерпретатор, физика, рендеринг через SDL2 и sokol_gfx, сборка игр в standalone.",
-    "Ещё держу инфраструктуру: LM Chat × Colibri, relay, Linux и systemd."
+    "Ещё держу инфраструктуру: Lumen Bridge, relay, Linux и systemd."
   ],
   "status": "Сейчас в работе Aethryn 0.1.1. Версия собирает 3D-сцену, считает физику и делает standalone-приложения.",
   "aethryn_note": "Версия 0.1.1: рабочий MVP. Свой язык `.ae`, интерпретатор, физика, A* навигация, рендер на SDL2 + sokol_gfx. Тени, звук и анимации пока в планах.",
@@ -13,6 +13,7 @@
     "Aethryn engine",
     "C++17",
     "свой язык .ae",
+    "Lumen Bridge",
     "тех.админ"
   ],
   "links": [
@@ -29,10 +30,10 @@
       "color": "00599C"
     },
     {
-      "label": "LM Chat",
-      "url": "https://github.com/creator-mine/lm-chat",
-      "logo": "openai",
-      "color": "412991"
+      "label": "Lumen Bridge",
+      "url": "https://github.com/Lumen-Bridge/Lumen-Bridge-CB",
+      "logo": "flutter",
+      "color": "02569B"
     }
   ],
   "projects": [
@@ -43,10 +44,22 @@
       "description": "3D-движок: свой язык .ae, интерпретатор, физика, A* навигация, standalone-сборка."
     },
     {
-      "name": "LM Chat × Colibri",
-      "url": "https://github.com/creator-mine/lm-chat",
+      "name": "Lumen Bridge",
+      "url": "https://github.com/Lumen-Bridge/Lumen-Bridge-CB",
       "stack": "Flutter · Dart · Go",
-      "description": "Клиент для LM Studio и Colibri: чаты, модели, relay. Командный проект."
+      "description": "Клиент для LM Studio и Colibri, панель Colibri Control и документация."
+    },
+    {
+      "name": "Lumen Bridge App",
+      "url": "https://github.com/Lumen-Bridge/Lumen-Bridge-App",
+      "stack": "Android · Windows · Linux",
+      "description": "Релизы APK, EXE, portable и Linux с проверкой SHA-256."
+    },
+    {
+      "name": "Lumen Bridge Relay",
+      "url": "https://github.com/Lumen-Bridge/Lumen-Bridge-Relay",
+      "stack": "Go · WebSocket · E2E",
+      "description": "Relay, агент и deploy-скрипты для удалённого доступа."
     },
     {
       "name": "Profile as Code",
