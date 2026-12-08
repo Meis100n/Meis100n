@@ -1,0 +1,143 @@
+{
+  "name": "Meison",
+  "login": "Meis100n",
+  "tagline": "самый ленивый тех.админ на свете",
+  "headline": "локальный AI-стек без облака",
+  "about": [
+    "Собираю домашнюю инфраструктуру для AI: **LM Chat** на Android, Windows и Linux, **Colibri** как локальный движок и **relay** для доступа снаружи.",
+    "Люблю, когда всё работает само: systemd, GitHub Actions, понятные логи и минимум магии."
+  ],
+  "status": "Сейчас развиваю **LM Chat × Colibri** и relay для удалённого доступа.",
+  "typing": [
+    "тех.админ",
+    "локальный AI без облака",
+    "LM Chat × Colibri",
+    "systemd, relay и немного магии"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Meis100n",
+      "logo": "github",
+      "color": "181717"
+    },
+    {
+      "label": "LM Chat",
+      "url": "https://github.com/creator-mine/lm-chat",
+      "logo": "openai",
+      "color": "412991"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/Meis100n/Meis100n/issues",
+      "logo": "githubactions",
+      "color": "2088FF"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "logo": "python",
+      "color": "3776AB"
+    },
+    {
+      "name": "Dart",
+      "logo": "dart",
+      "color": "0175C2"
+    },
+    {
+      "name": "Flutter",
+      "logo": "flutter",
+      "color": "02569B"
+    },
+    {
+      "name": "Go",
+      "logo": "go",
+      "color": "00ADD8"
+    },
+    {
+      "name": "C++",
+      "logo": "cplusplus",
+      "color": "00599C"
+    },
+    {
+      "name": "Linux",
+      "logo": "linux",
+      "color": "FCC624",
+      "logoColor": "111111"
+    },
+    {
+      "name": "systemd",
+      "logo": "systemd",
+      "color": "30B0C7"
+    },
+    {
+      "name": "Docker",
+      "logo": "docker",
+      "color": "2496ED"
+    },
+    {
+      "name": "SQLite",
+      "logo": "sqlite",
+      "color": "003B57"
+    },
+    {
+      "name": "GitHub Actions",
+      "logo": "githubactions",
+      "color": "2088FF"
+    },
+    {
+      "name": "nginx",
+      "logo": "nginx",
+      "color": "009639"
+    },
+    {
+      "name": "Colibri",
+      "logo": null,
+      "color": "8B5CF6"
+    },
+    {
+      "name": "LM Studio",
+      "logo": null,
+      "color": "323232"
+    }
+  ],
+  "projects": [
+    {
+      "name": "LM Chat × Colibri",
+      "url": "https://github.com/creator-mine/lm-chat",
+      "repo": "creator-mine/lm-chat",
+      "stack": "Flutter · Dart · Go",
+      "description": "Клиент для LM Studio и Colibri: чаты, модели, relay, обновления. Командный проект.",
+      "emoji": "🧠"
+    },
+    {
+      "name": "Aethryn Engine",
+      "url": "https://github.com/Meis100n/Aethryn-engine",
+      "repo": "Meis100n/Aethryn-engine",
+      "stack": "C++",
+      "description": "Экспериментальный игровой движок.",
+      "emoji": "🕹️"
+    },
+    {
+      "name": "Profile as Code",
+      "url": "https://github.com/Meis100n/Meis100n",
+      "repo": "Meis100n/Meis100n",
+      "stack": "Python · JSON",
+      "description": "Эта страница: данные в profile.json, рендер в README, автосборка в Actions.",
+      "emoji": "✨"
+    }
+  ],
+  "principles": [
+    "Self-hosted first: данные и модели остаются у меня.",
+    "Скучные технологии, которые работают: systemd, SQLite, nginx.",
+    "Если это повторяется — это автоматизируется."
+  ],
+  "theme": {
+    "accent": "8B5CF6",
+    "accent2": "22D3EE",
+    "stats_theme": "tokyonight",
+    "card_bg": "1a1b27",
+    "text_color": "c9d1d9"
+  }
+}
