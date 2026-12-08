@@ -81,7 +81,6 @@ git push
   {
     "name": "LM Chat × Colibri",
     "url": "https://github.com/creator-mine/lm-chat",
-    "repo": "creator-mine/lm-chat",
     "stack": "Flutter · Dart · Go",
     "description": "Что это и зачем.",
     "emoji": "🧠"
@@ -89,7 +88,7 @@ git push
 ]
 ```
 
-`repo` нужен для бейджа со звёздами; можно убрать.
+Поле `emoji` можно заменить на любое другое.
 
 ### Цвета и статистика
 
@@ -115,7 +114,7 @@ git push
 - `{{badges}}`, `{{links}}`, `{{typing}}`
 - `{{about}}`, `{{status}}`, `{{principles}}`
 - `{{stack}}`, `{{projects}}`
-- `{{summary_url}}`, `{{stats_url}}`, `{{streak_url}}`
+- `{{summary_url}}`, `{{streak_url}}`
 - `{{repos_lang_url}}`, `{{commit_lang_url}}`
 
 Можно менять порядок блоков, добавлять свои заголовки и текст. Если нужен

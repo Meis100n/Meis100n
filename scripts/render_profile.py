@@ -59,7 +59,7 @@ def typing(data: dict, theme: dict) -> str:
     url = (
         "https://readme-typing-svg.demolab.com?font=JetBrains+Mono"
         f"&weight=600&size=20&duration=3500&pause=800&color={accent}"
-        f"&center=true&vCenter=true&width=700&lines={lines}"
+        f"&center=true&vCenter=true&width=900&lines={lines}"
     )
     return f'<img src="{url}" alt="typing" />'
 
@@ -113,27 +113,19 @@ def principles(data: dict) -> str:
 
 
 def projects(data: dict, theme: dict) -> str:
-    accent = theme.get("accent", "8B5CF6")
     rows = []
     for item in data.get("projects", []):
-        stars = ""
-        if item.get("repo"):
-            stars = (
-                f' <img src="https://img.shields.io/github/stars/{item["repo"]}'
-                f'?style=flat-square&color={accent}&labelColor=1f2937" alt="stars" />'
-            )
         rows.append(
             f'| {item.get("emoji", "•")} | '
-            f'**[{item["name"]}]({item["url"]})**{stars} | '
-            f'`{item.get("stack", "")}` | {item["description"]} |'
+            f'**[{item["name"]}]({item["url"]})**<br>`{item.get("stack", "")}` '
+            f'| {item["description"]} |'
         )
     table = [
-        "| | Проект | Стек | Описание |",
-        "|:--:|---|---|---|",
+        "| | Проект | Что это |",
+        "|:--:|---|---|",
         *rows,
     ]
     return "\n".join(table)
-
 
 def stats(data: dict, theme: dict) -> dict[str, str]:
     login = data["login"]
@@ -141,10 +133,6 @@ def stats(data: dict, theme: dict) -> dict[str, str]:
     summary = (
         "https://github-profile-summary-cards.vercel.app/api/cards/"
         f"profile-details?username={q(login)}&theme={q(t)}"
-    )
-    stats_card = (
-        "https://github-profile-summary-cards.vercel.app/api/cards/"
-        f"stats?username={q(login)}&theme={q(t)}"
     )
     streak = (
         "https://streak-stats.demolab.com?"
@@ -164,7 +152,6 @@ def stats(data: dict, theme: dict) -> dict[str, str]:
     )
     return {
         "summary_url": summary,
-        "stats_url": stats_card,
         "streak_url": streak,
         "repos_lang_url": repos_lang,
         "commit_lang_url": commit_lang,

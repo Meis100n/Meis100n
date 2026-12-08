@@ -1,8 +1,6 @@
 <!-- This file is rendered into README.md. Edit profile.json for content, or this template for layout. -->
 {{header}}
 
-<h1 align="center">{{name}}</h1>
-<p align="center"><em>{{tagline}}</em></p>
 <p align="center"><b>{{headline}}</b></p>
 
 <p align="center">{{badges}}</p>
@@ -55,7 +53,6 @@
 </p>
 
 <p align="center">
-  <img width="49%" src="{{stats_url}}" alt="GitHub stats" />
   <img width="49%" src="{{streak_url}}" alt="GitHub streak" />
 </p>
 
