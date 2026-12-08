@@ -72,7 +72,7 @@ def badges(data: dict) -> str:
         f"https://img.shields.io/github/followers/{q(login)}"
         f"?label=followers&style=for-the-badge&color={accent2}&labelColor=1f2937"
     )
-    focus = badge("focus: local AI", accent)
+    focus = badge("focus: Aethryn", accent)
     return " ".join(
         [
             f'<img src="{followers}" alt="followers" />',
@@ -108,21 +108,16 @@ def about(data: dict) -> str:
     return "\n\n".join(data.get("about", []))
 
 
-def principles(data: dict) -> str:
-    return "\n".join(f"- {value}" for value in data.get("principles", []))
-
-
 def projects(data: dict, theme: dict) -> str:
     rows = []
     for item in data.get("projects", []):
         rows.append(
-            f'| {item.get("emoji", "•")} | '
-            f'**[{item["name"]}]({item["url"]})**<br>`{item.get("stack", "")}` '
+            f'| [{item["name"]}]({item["url"]})<br>`{item.get("stack", "")}` '
             f'| {item["description"]} |'
         )
     table = [
-        "| | Проект | Что это |",
-        "|:--:|---|---|",
+        "| Проект | Что это |",
+        "|---|---|",
         *rows,
     ]
     return "\n".join(table)
@@ -165,7 +160,7 @@ def main() -> None:
         "status": data.get("status", ""),
         "stack": stack(data),
         "projects": projects(data, theme),
-        "principles": principles(data),
+        "aethryn_note": data.get("aethryn_note", ""),
         **stats(data, theme),
     }
     output = template

@@ -83,12 +83,11 @@ git push
     "url": "https://github.com/creator-mine/lm-chat",
     "stack": "Flutter · Dart · Go",
     "description": "Что это и зачем.",
-    "emoji": "🧠"
   }
 ]
 ```
 
-Поле `emoji` можно заменить на любое другое.
+Поле `stack` выводится под названием проекта.
 
 ### Цвета и статистика
 
@@ -112,7 +111,7 @@ git push
 - `{{header}}`, `{{footer}}` — волны
 - `{{name}}`, `{{tagline}}`, `{{headline}}`
 - `{{badges}}`, `{{links}}`, `{{typing}}`
-- `{{about}}`, `{{status}}`, `{{principles}}`
+- `{{about}}`, `{{status}}`, `{{aethryn_note}}`
 - `{{stack}}`, `{{projects}}`
 - `{{summary_url}}`
 - `{{repos_lang_url}}`, `{{commit_lang_url}}`

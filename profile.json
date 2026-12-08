@@ -2,17 +2,18 @@
   "name": "Meison",
   "login": "Meis100n",
   "tagline": "самый ленивый тех.админ на свете",
-  "headline": "локальный AI-стек без облака",
+  "headline": "пишу 3D-движок Aethryn на C++17",
   "about": [
-    "Собираю домашнюю инфраструктуру для AI: **LM Chat** на Android, Windows и Linux, **Colibri** как локальный движок и **relay** для доступа снаружи.",
-    "Люблю, когда всё работает само: systemd, GitHub Actions, понятные логи и минимум магии."
+    "Основное занятие: Aethryn. Это 3D-движок на C++17, который я пишу с нуля. У него свой язык `.ae`, интерпретатор, физика, рендеринг через SDL2 и sokol_gfx, сборка игр в standalone.",
+    "Ещё держу инфраструктуру: LM Chat × Colibri, relay, Linux и systemd."
   ],
-  "status": "Сейчас развиваю **LM Chat × Colibri** и relay для удалённого доступа.",
+  "status": "Сейчас в работе Aethryn 0.1.1. Версия собирает 3D-сцену, считает физику и делает standalone-приложения.",
+  "aethryn_note": "Версия 0.1.1: рабочий MVP. Свой язык `.ae`, интерпретатор, физика, A* навигация, рендер на SDL2 + sokol_gfx. Тени, звук и анимации пока в планах.",
   "typing": [
-    "тех.админ",
-    "LM Chat × Colibri",
-    "systemd, relay, nginx",
-    "минимум магии"
+    "Aethryn engine",
+    "C++17",
+    "свой язык .ae",
+    "тех.админ"
   ],
   "links": [
     {
@@ -22,113 +23,54 @@
       "color": "181717"
     },
     {
-      "label": "LM Chat",
-      "url": "https://github.com/creator-mine/lm-chat",
-      "logo": "openai",
-      "color": "412991"
-    },
-    {
-      "label": "Issues",
-      "url": "https://github.com/Meis100n/Meis100n/issues",
-      "logo": "githubactions",
-      "color": "2088FF"
-    }
-  ],
-  "stack": [
-    {
-      "name": "Python",
-      "logo": "python",
-      "color": "3776AB"
-    },
-    {
-      "name": "Dart",
-      "logo": "dart",
-      "color": "0175C2"
-    },
-    {
-      "name": "Flutter",
-      "logo": "flutter",
-      "color": "02569B"
-    },
-    {
-      "name": "Go",
-      "logo": "go",
-      "color": "00ADD8"
-    },
-    {
-      "name": "C++",
+      "label": "Aethryn",
+      "url": "https://github.com/Meis100n/Aethryn-engine",
       "logo": "cplusplus",
       "color": "00599C"
     },
     {
-      "name": "Linux",
-      "logo": "linux",
-      "color": "FCC624",
-      "logoColor": "111111"
-    },
-    {
-      "name": "systemd",
-      "logo": "systemd",
-      "color": "30B0C7"
-    },
-    {
-      "name": "Docker",
-      "logo": "docker",
-      "color": "2496ED"
-    },
-    {
-      "name": "SQLite",
-      "logo": "sqlite",
-      "color": "003B57"
-    },
-    {
-      "name": "GitHub Actions",
-      "logo": "githubactions",
-      "color": "2088FF"
-    },
-    {
-      "name": "nginx",
-      "logo": "nginx",
-      "color": "009639"
-    },
-    {
-      "name": "Colibri",
-      "logo": null,
-      "color": "8B5CF6"
-    },
-    {
-      "name": "LM Studio",
-      "logo": null,
-      "color": "323232"
+      "label": "LM Chat",
+      "url": "https://github.com/creator-mine/lm-chat",
+      "logo": "openai",
+      "color": "412991"
     }
   ],
+  "stack": [
+    {"name": "C++", "logo": "cplusplus", "color": "00599C"},
+    {"name": "CMake", "logo": "cmake", "color": "064F8C"},
+    {"name": "SDL2", "logo": "sdl", "color": "0B4F6C"},
+    {"name": "OpenGL", "logo": "opengl", "color": "5586A4"},
+    {"name": "Python", "logo": "python", "color": "3776AB"},
+    {"name": "Dart", "logo": "dart", "color": "0175C2"},
+    {"name": "Flutter", "logo": "flutter", "color": "02569B"},
+    {"name": "Go", "logo": "go", "color": "00ADD8"},
+    {"name": "Linux", "logo": "linux", "color": "FCC624", "logoColor": "111111"},
+    {"name": "systemd", "logo": "systemd", "color": "30B0C7"},
+    {"name": "Docker", "logo": "docker", "color": "2496ED"},
+    {"name": "SQLite", "logo": "sqlite", "color": "003B57"},
+    {"name": "nginx", "logo": "nginx", "color": "009639"},
+    {"name": "Colibri", "logo": null, "color": "8B5CF6"},
+    {"name": "LM Studio", "logo": null, "color": "323232"}
+  ],
   "projects": [
+    {
+      "name": "Aethryn",
+      "url": "https://github.com/Meis100n/Aethryn-engine",
+      "stack": "C++17 · SDL2 · sokol_gfx",
+      "description": "3D-движок: свой язык .ae, интерпретатор, физика, A* навигация, standalone-сборка."
+    },
     {
       "name": "LM Chat × Colibri",
       "url": "https://github.com/creator-mine/lm-chat",
       "stack": "Flutter · Dart · Go",
-      "description": "Клиент для LM Studio и Colibri: чаты, модели, relay, обновления. Командный проект.",
-      "emoji": "🧠"
-    },
-    {
-      "name": "Aethryn Engine",
-      "url": "https://github.com/Meis100n/Aethryn-engine",
-      "stack": "C++",
-      "description": "Экспериментальный игровой движок.",
-      "emoji": "🕹️"
+      "description": "Клиент для LM Studio и Colibri: чаты, модели, relay. Командный проект."
     },
     {
       "name": "Profile as Code",
       "url": "https://github.com/Meis100n/Meis100n",
       "stack": "Python · JSON",
-      "description": "Эта страница: данные в profile.json, рендер в README, автосборка в Actions.",
-      "emoji": "✨"
+      "description": "Эта страница: данные в profile.json, шаблон и рендер в README."
     }
-  ],
-  "principles": [
-    "Self-hosted first: данные и модели остаются у меня.",
-    "Скучные технологии, которые работают: systemd, SQLite, nginx.",
-    "Если это повторяется — это автоматизируется."
   ],
   "theme": {
     "accent": "8B5CF6",

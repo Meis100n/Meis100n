@@ -22,17 +22,16 @@
 
 ### Чем занимаюсь
 
-- 🧠 Локальные LLM: LM Studio, Colibri, GGUF
-- 📱 Кроссплатформенный клиент: Flutter
-- 🌐 Relay и удалённый доступ без облака
-- ⚙️ systemd, nginx, Docker, автоматизация
+- Aethryn: движок, язык, физика, рендер
+- LM Chat × Colibri: клиент и relay
+- Linux, systemd, nginx, Docker
 
 </td>
 <td width="50%" valign="top">
 
-### Принципы
+### Aethryn
 
-{{principles}}
+{{aethryn_note}}
 
 </td>
 </tr>
@@ -58,9 +57,5 @@
 </p>
 
 ---
-
-<p align="center">
-  <sub>Автоматизируй всё, что можно автоматизировать.</sub>
-</p>
 
 {{footer}}
