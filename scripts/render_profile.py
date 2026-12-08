@@ -90,19 +90,6 @@ def links(data: dict) -> str:
     return " ".join(items)
 
 
-def stack(data: dict) -> str:
-    items = []
-    for item in data.get("stack", []):
-        items.append(
-            badge(
-                item["name"],
-                item["color"],
-                item.get("logo"),
-                item.get("logoColor", "white"),
-            )
-        )
-    return " ".join(items)
-
 
 def about(data: dict) -> str:
     return "\n\n".join(data.get("about", []))
@@ -129,18 +116,8 @@ def stats(data: dict, theme: dict) -> dict[str, str]:
         "https://github-profile-summary-cards.vercel.app/api/cards/"
         f"profile-details?username={q(login)}&theme={q(t)}"
     )
-    repos_lang = (
-        "https://github-profile-summary-cards.vercel.app/api/cards/"
-        f"repos-per-language?username={q(login)}&theme={q(t)}"
-    )
-    commit_lang = (
-        "https://github-profile-summary-cards.vercel.app/api/cards/"
-        f"most-commit-language?username={q(login)}&theme={q(t)}"
-    )
     return {
         "summary_url": summary,
-        "repos_lang_url": repos_lang,
-        "commit_lang_url": commit_lang,
     }
 
 def main() -> None:
@@ -158,7 +135,6 @@ def main() -> None:
         "typing": typing(data, theme),
         "about": about(data),
         "status": data.get("status", ""),
-        "stack": stack(data),
         "projects": projects(data, theme),
         "aethryn_note": data.get("aethryn_note", ""),
         **stats(data, theme),

@@ -1,8 +1,8 @@
 {
   "name": "Meison",
   "login": "Meis100n",
-  "tagline": "самый ленивый тех.админ на свете",
-  "headline": "пишу 3D-движок Aethryn на C++17",
+  "tagline": "Aethryn engine",
+  "headline": "3D-движок на C++17",
   "about": [
     "Основное занятие: Aethryn. Это 3D-движок на C++17, который я пишу с нуля. У него свой язык `.ae`, интерпретатор, физика, рендеринг через SDL2 и sokol_gfx, сборка игр в standalone.",
     "Ещё держу инфраструктуру: LM Chat × Colibri, relay, Linux и systemd."
@@ -34,23 +34,6 @@
       "logo": "openai",
       "color": "412991"
     }
-  ],
-  "stack": [
-    {"name": "C++", "logo": "cplusplus", "color": "00599C"},
-    {"name": "CMake", "logo": "cmake", "color": "064F8C"},
-    {"name": "SDL2", "logo": "sdl", "color": "0B4F6C"},
-    {"name": "OpenGL", "logo": "opengl", "color": "5586A4"},
-    {"name": "Python", "logo": "python", "color": "3776AB"},
-    {"name": "Dart", "logo": "dart", "color": "0175C2"},
-    {"name": "Flutter", "logo": "flutter", "color": "02569B"},
-    {"name": "Go", "logo": "go", "color": "00ADD8"},
-    {"name": "Linux", "logo": "linux", "color": "FCC624", "logoColor": "111111"},
-    {"name": "systemd", "logo": "systemd", "color": "30B0C7"},
-    {"name": "Docker", "logo": "docker", "color": "2496ED"},
-    {"name": "SQLite", "logo": "sqlite", "color": "003B57"},
-    {"name": "nginx", "logo": "nginx", "color": "009639"},
-    {"name": "Colibri", "logo": null, "color": "8B5CF6"},
-    {"name": "LM Studio", "logo": null, "color": "323232"}
   ],
   "projects": [
     {

@@ -65,15 +65,6 @@ git push
 `logo` — имя логотипа из [Simple Icons](https://simpleicons.org/).
 Можно поставить `null`, тогда будет просто цветная плашка.
 
-### Стек
-
-```json
-"stack": [
-  {"name": "Python", "logo": "python", "color": "3776AB"},
-  {"name": "Colibri", "logo": null, "color": "8B5CF6"}
-]
-```
-
 ### Проекты
 
 ```json
@@ -112,9 +103,8 @@ git push
 - `{{name}}`, `{{tagline}}`, `{{headline}}`
 - `{{badges}}`, `{{links}}`, `{{typing}}`
 - `{{about}}`, `{{status}}`, `{{aethryn_note}}`
-- `{{stack}}`, `{{projects}}`
+- `{{projects}}`
 - `{{summary_url}}`
-- `{{repos_lang_url}}`, `{{commit_lang_url}}`
 
 Можно менять порядок блоков, добавлять свои заголовки и текст. Если нужен
 новый динамический блок, добавь его в `scripts/render_profile.py`.

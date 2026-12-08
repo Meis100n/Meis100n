@@ -37,10 +37,6 @@
 </tr>
 </table>
 
-## Стек
-
-<p align="center">{{stack}}</p>
-
 ## Проекты
 
 {{projects}}
@@ -49,11 +45,6 @@
 
 <p align="center">
   <img width="100%" src="{{summary_url}}" alt="Profile summary" />
-</p>
-
-<p align="center">
-  <img width="49%" src="{{repos_lang_url}}" alt="Repositories per language" />
-  <img width="49%" src="{{commit_lang_url}}" alt="Most used languages" />
 </p>
 
 ---
