@@ -53,10 +53,6 @@
 </p>
 
 <p align="center">
-  <img width="49%" src="{{streak_url}}" alt="GitHub streak" />
-</p>
-
-<p align="center">
   <img width="49%" src="{{repos_lang_url}}" alt="Repositories per language" />
   <img width="49%" src="{{commit_lang_url}}" alt="Most used languages" />
 </p>

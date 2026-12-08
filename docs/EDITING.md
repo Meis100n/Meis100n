@@ -114,7 +114,7 @@ git push
 - `{{badges}}`, `{{links}}`, `{{typing}}`
 - `{{about}}`, `{{status}}`, `{{principles}}`
 - `{{stack}}`, `{{projects}}`
-- `{{summary_url}}`, `{{streak_url}}`
+- `{{summary_url}}`
 - `{{repos_lang_url}}`, `{{commit_lang_url}}`
 
 Можно менять порядок блоков, добавлять свои заголовки и текст. Если нужен

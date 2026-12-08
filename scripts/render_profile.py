@@ -59,7 +59,7 @@ def typing(data: dict, theme: dict) -> str:
     url = (
         "https://readme-typing-svg.demolab.com?font=JetBrains+Mono"
         f"&weight=600&size=20&duration=3500&pause=800&color={accent}"
-        f"&center=true&vCenter=true&width=900&lines={lines}"
+        f"&center=true&vCenter=true&width=650&lines={lines}"
     )
     return f'<img src="{url}" alt="typing" />'
 
@@ -134,14 +134,6 @@ def stats(data: dict, theme: dict) -> dict[str, str]:
         "https://github-profile-summary-cards.vercel.app/api/cards/"
         f"profile-details?username={q(login)}&theme={q(t)}"
     )
-    streak = (
-        "https://streak-stats.demolab.com?"
-        f"user={q(login)}&theme={q(t)}&hide_border=true"
-        f"&background={theme.get('card_bg', '1a1b27')}"
-        f"&ring={theme.get('accent', '8B5CF6')}"
-        f"&fire={theme.get('accent2', '22D3EE')}"
-        f"&currStreakLabel={theme.get('accent', '8B5CF6')}"
-    )
     repos_lang = (
         "https://github-profile-summary-cards.vercel.app/api/cards/"
         f"repos-per-language?username={q(login)}&theme={q(t)}"
@@ -152,7 +144,6 @@ def stats(data: dict, theme: dict) -> dict[str, str]:
     )
     return {
         "summary_url": summary,
-        "streak_url": streak,
         "repos_lang_url": repos_lang,
         "commit_lang_url": commit_lang,
     }

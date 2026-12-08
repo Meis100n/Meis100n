@@ -6,7 +6,7 @@
 <p align="center"><img src="https://img.shields.io/github/followers/Meis100n?label=followers&style=for-the-badge&color=22D3EE&labelColor=1f2937" alt="followers" /> <img src="https://img.shields.io/badge/focus%3A%20local%20AI-8B5CF6?style=for-the-badge" alt="focus: local AI" /></p>
 <p align="center"><a href="https://github.com/Meis100n"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://github.com/creator-mine/lm-chat"><img src="https://img.shields.io/badge/LM%20Chat-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LM Chat" /></a> <a href="https://github.com/Meis100n/Meis100n/issues"><img src="https://img.shields.io/badge/Issues-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="Issues" /></a></p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=800&color=8B5CF6&center=true&vCenter=true&width=900&lines=%D1%82%D0%B5%D1%85.%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%3B%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20AI%20%D0%B1%D0%B5%D0%B7%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0%3BLM%20Chat%20%C3%97%20Colibri%3Bsystemd%2C%20relay%20%D0%B8%20%D0%BD%D0%B5%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B0%D0%B3%D0%B8%D0%B8" alt="typing" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=800&color=8B5CF6&center=true&vCenter=true&width=650&lines=%D1%82%D0%B5%D1%85.%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%3BLM%20Chat%20%C3%97%20Colibri%3Bsystemd%2C%20relay%2C%20nginx%3B%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC%20%D0%BC%D0%B0%D0%B3%D0%B8%D0%B8" alt="typing" /></p>
 
 ---
 
@@ -58,10 +58,6 @@
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Meis100n&theme=tokyonight" alt="Profile summary" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=Meis100n&theme=tokyonight&hide_border=true&background=1a1b27&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6" alt="GitHub streak" />
 </p>
 
 <p align="center">

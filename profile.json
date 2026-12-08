@@ -10,9 +10,9 @@
   "status": "Сейчас развиваю **LM Chat × Colibri** и relay для удалённого доступа.",
   "typing": [
     "тех.админ",
-    "локальный AI без облака",
     "LM Chat × Colibri",
-    "systemd, relay и немного магии"
+    "systemd, relay, nginx",
+    "минимум магии"
   ],
   "links": [
     {
